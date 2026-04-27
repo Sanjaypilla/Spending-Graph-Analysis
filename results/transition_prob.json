@@ -1,0 +1,12 @@
+{
+    "coffee": {
+        "snacks": 0.75,
+        "shopping": 0.25
+    },
+    "snacks": {
+        "shopping": 1.0
+    },
+    "shopping": {
+        "coffee": 1.0
+    }
+}
